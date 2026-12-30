@@ -5,12 +5,13 @@ Consolidated draft educational references for biology and adjacent disciplines. 
 - [Genetics](genetics/README.md) — draft; population genetics and a standalone drift simulation.
 - [Cell biology](cell-biology/README.md) — draft; passive membrane transport and conservation model.
 - [Molecular biology](molecular-biology/README.md) — draft; short-fragment genetic information flow.
-- Planned: evolution, ecology, microbiology, physiology and biochemistry.
+- [Ecology](ecology/README.md) — draft; logistic and predator–prey population models.
+- Planned: evolution, microbiology, physiology and biochemistry.
 
 Start with the domain index and sources. See [roadmap](ROADMAP.md) and [agent guide](AGENTS.md).
 
 ## Biology, genetics and computational life science resources
 
-The initial educational collection covers population genetics, genetic drift simulation, cell membrane transport, molecular biology and genetic information flow. Evolution, ecology, microbiology, physiology and biochemistry are planned rather than completed.
+The initial educational collection covers population genetics, genetic drift simulation, cell membrane transport, molecular biology and genetic information flow. Ecology now includes draft population dynamics models. Evolution, microbiology, physiology and biochemistry remain planned.
 
 Related: [Medical and pharmacology knowledge base](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base) and [Physical Sciences Knowledge Base](https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base) for chemistry and physics.

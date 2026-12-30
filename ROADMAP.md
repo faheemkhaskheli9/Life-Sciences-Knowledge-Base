@@ -5,6 +5,7 @@
 - [ ] Expand inheritance, molecular genetics and population models.
 - [x] Start cell biology with passive membrane transport.
 - [x] Add enzyme saturation and toy ATP turnover models.
-- [ ] Expand cell biology with organelles and metabolic pathways; start evolution and ecology.
+- [x] Start ecology with logistic and predator–prey models.
+- [ ] Expand cell biology with organelles and metabolic pathways; start evolution.
 - [ ] Add microbiology, physiology and biochemistry conceptual references.
 - [ ] Independently review drafts and tests.
