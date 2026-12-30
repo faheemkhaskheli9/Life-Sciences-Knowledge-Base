@@ -3,3 +3,4 @@
 > Draft educational references, not clinical advice.
 
 - [Genetics](genetics/README.md): neutral genetic drift, finite populations, allele frequency.
+- [Cell biology](cell-biology/README.md): passive transport and concentration gradients.
