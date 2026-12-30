@@ -6,3 +6,7 @@
 - [Cell biology](cell-biology/README.md): passive transport and concentration gradients.
 - [Molecular biology](molecular-biology/README.md): complementary bases, coding RNA, standard genetic code.
 - [Ecology](ecology/README.md): logistic population growth and predator–prey models.
+- [Evolution](evolution/README.md) — draft; selection mutation.
+- [Microbiology](microbiology/README.md) — draft; ideal binary fission.
+- [Physiology](physiology/README.md) — draft; homeostatic feedback.
+- [Biochemistry](biochemistry/README.md) — draft; serial reaction network.

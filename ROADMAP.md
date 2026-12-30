@@ -6,6 +6,7 @@
 - [x] Start cell biology with passive membrane transport.
 - [x] Add enzyme saturation and toy ATP turnover models.
 - [x] Start ecology with logistic and predator–prey models.
-- [ ] Expand cell biology with organelles and metabolic pathways; start evolution.
-- [ ] Add microbiology, physiology and biochemistry conceptual references.
+- [x] Start evolution with abstract selection and state switching.
+- [ ] Expand cell biology with organelles and metabolic pathway concepts.
+- [x] Start microbiology, physiology and biochemistry with abstract conceptual models.
 - [ ] Independently review drafts and tests.
