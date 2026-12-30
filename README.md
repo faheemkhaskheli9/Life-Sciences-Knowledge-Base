@@ -4,6 +4,7 @@ Consolidated draft educational references for biology and adjacent disciplines. 
 
 - [Genetics](genetics/README.md) — draft; population genetics and a standalone drift simulation.
 - [Cell biology](cell-biology/README.md) — draft; passive membrane transport and conservation model.
-- Planned: molecular biology, evolution, ecology, microbiology, physiology and biochemistry.
+- [Molecular biology](molecular-biology/README.md) — draft; short-fragment genetic information flow.
+- Planned: evolution, ecology, microbiology, physiology and biochemistry.
 
 Start with the domain index and sources. See [roadmap](ROADMAP.md) and [agent guide](AGENTS.md).
