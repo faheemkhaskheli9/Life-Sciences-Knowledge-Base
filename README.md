@@ -2,7 +2,7 @@
 
 Consolidated draft educational references for biology and adjacent disciplines. Separate from the [Medical Knowledge Base](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base), which covers clinical topics.
 
-- [Genetics](genetics/README.md) — draft; population genetics and a standalone drift simulation.
+- [Genetics](genetics/README.md) — draft; genetic drift and symbolic Mendelian inheritance.
 - [Cell biology](cell-biology/README.md) — draft; passive membrane transport and conservation model.
 - [Molecular biology](molecular-biology/README.md) — draft; short-fragment genetic information flow.
 - [Ecology](ecology/README.md) — draft; logistic and predator–prey population models.
