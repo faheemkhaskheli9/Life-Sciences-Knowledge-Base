@@ -15,3 +15,7 @@ Start with the domain index and sources. See [roadmap](ROADMAP.md) and [agent gu
 The initial educational collection covers population genetics, genetic drift simulation, cell membrane transport, molecular biology and genetic information flow. Ecology now includes draft population dynamics models. Evolution, microbiology, physiology and biochemistry remain planned.
 
 Related: [Medical and pharmacology knowledge base](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base) and [Physical Sciences Knowledge Base](https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base) for chemistry and physics.
+
+## Validation
+
+Run `python check_simulations.py` from the repository root to run each model's tests independently and check its CSV output. No dependencies beyond Python 3.10+.
