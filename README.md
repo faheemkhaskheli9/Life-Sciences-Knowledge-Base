@@ -19,3 +19,5 @@ Related: [Medical and pharmacology knowledge base](https://github.com/faheemkhas
 ## Validation
 
 Run `python check_simulations.py` from the repository root to run each model's tests independently and check its CSV output. No dependencies beyond Python 3.10+.
+
+Browse the [public knowledge base directory](https://github.com/faheemkhaskheli9/KnowledgeBase) for other disciplines.
