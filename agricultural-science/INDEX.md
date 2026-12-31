@@ -6,3 +6,10 @@
 - [Operations, quality, food safety and resilience](topics/operations-and-food-safety.md) — crop scheduling; biosecurity; food safety; IPM; sanitation; traceability; cold chain; reliability
 - [Techno-economics, benchmarks and environmental performance](topics/economics-and-environment.md) — unit economics; land efficiency; LCA; energy intensity; water use; carbon; yield; sensitivity
 - [Pilot planning, Pakistan considerations and research agenda](topics/implementation-and-research.md) — Pakistan; Sindh; Karachi; pilot farming; research gaps; field trials; solar; greenhouse comparison
+- [Greenhouse farming and protected cultivation](topics/greenhouse-farming.md) — greenhouse farming; high tunnels; protected horticulture; climate control; ventilation; passive solar; shade net
+- [Soil science, soil health and nutrient cycling](topics/soil-science.md) — soil science; soil health; texture; structure; soil organic matter; soil testing; fertility; salinity
+- [Irrigation and agricultural water management](topics/irrigation-and-water-management.md) — irrigation; drip irrigation; sprinkler; flood irrigation; evapotranspiration; soil water balance; salinity; Indus basin
+- [Precision agriculture and remote sensing](topics/precision-agriculture.md) — precision agriculture; remote sensing; satellite imagery; NDVI; GNSS; variable rate application; drones; crop monitoring
+- [Crop genetics, plant breeding and cultivar improvement](topics/crop-genetics-and-breeding.md) — crop genetics; plant breeding; genomic selection; phenotyping; marker assisted selection; genotype environment interaction; seed systems
+- [Agricultural robotics and mechanization](topics/agricultural-robotics.md) — agricultural robotics; farm robots; agricultural machinery; robotic harvesting; autonomous tractor; field navigation; machine safety
+- [Autonomous farming systems and decision support](topics/autonomous-farming.md) — autonomous farming; farm automation; edge AI; IoT; autonomous machinery; farm management; digital twin; decision support

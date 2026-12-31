@@ -11,4 +11,6 @@
 - [ ] Expand cell biology with organelles and metabolic pathway concepts.
 - [x] Start microbiology, physiology and biochemistry with abstract conceptual models.
 - [x] Start agricultural science with vertical farming and a standalone feasibility model.
+- [x] Expand agricultural science with protected and field farming, soils, irrigation, precision agriculture, crop genetics, robotics and autonomy; add standalone models.
+- [ ] Extend agricultural science with agroecology, crop protection, postharvest systems and climate adaptation.
 - [ ] Independently review drafts and tests.

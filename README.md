@@ -10,7 +10,7 @@ Consolidated draft educational references for biology and adjacent disciplines. 
 - [Microbiology](microbiology/README.md) — draft; ideal binary fission.
 - [Physiology](physiology/README.md) — draft; homeostatic feedback.
 - [Biochemistry](biochemistry/README.md) — draft; serial reaction network.
-- [Agricultural science](agricultural-science/README.md) — draft; vertical farming, controlled-environment agriculture, crop physiology, hydroponics, energy and sustainability.
+- [Agricultural science](agricultural-science/README.md) — draft; vertical farming, greenhouse farming, soils, irrigation, precision agriculture, crop breeding, farm robotics and autonomous farming.
 
 Start with the domain index and sources. See [roadmap](ROADMAP.md) and [agent guide](AGENTS.md).
 

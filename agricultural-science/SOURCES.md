@@ -20,3 +20,28 @@ All sources surfaced in research on 2026-12-31. This is a selective bibliography
 - [Ceccanti et al. (2026), energy/water/cost/carbon viability — modeled optimization](https://doi.org/10.1016/j.enconman.2025.120646).
 - [Frontiers in Sustainable Food Systems (2026), crop performance targets for cost competitiveness — modeled scenarios](https://doi.org/10.3389/fsufs.2026.1833809).
 - [npj Sustainable Agriculture (2025), indoor agriculture energy demand — multi-crop meta-analysis](https://www.nature.com/articles/s44264-025-00091-z).
+
+## Protected and open-field agriculture, breeding and automation
+
+- [FAO (2013), Good Agricultural Practices for greenhouse vegetable crops — Mediterranean climate areas](https://www.fao.org/4/i3284e/i3284e.pdf).
+- [Penn State Extension, High Tunnel Production](https://extension.psu.edu/high-tunnel-production).
+- [University of Minnesota Extension, Soil properties](https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/soil-properties).
+- [USDA NRCS, Soil Health Management](https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-management).
+- [FAO Irrigation and Drainage Paper 56, crop evapotranspiration](https://www.fao.org/4/X0490E/x0490e0a.htm).
+- [FAO Paper 56, single crop coefficient](https://www.fao.org/4/X0490E/x0490e0b.htm).
+- [University of Minnesota Extension, ET-based irrigation scheduling/water balance](https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/evapotranspiration-based-irrigation-scheduling-or-water-balance-method).
+- [FAO, Water Quality for Agriculture, salinity](https://www.fao.org/4/T0234e/T0234E02.htm).
+- [World Bank (2021), Groundwater in Pakistan’s Indus Basin: Present and Future Prospects](https://documents1.worldbank.org/curated/en/501941611237298661/pdf/Groundwater-in-Pakistan-s-Indus-Basin-Present-and-Future-Prospects.pdf).
+- [USDA ERS (2023), Precision Agriculture in the Digital Era](https://ers.usda.gov/publications/105893).
+- [USDA ARS, Benefits and Evolution of Precision Agriculture](https://www.ars.usda.gov/oc/utm/benefits-and-evolution-of-precision-agriculture/).
+- [USGS, Landsat Normalized Difference Vegetation Index](https://www.usgs.gov/landsat-missions/landsat-normalized-difference-vegetation-index).
+- [ESA, Sentinel-2 plant health](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-2/plant-health).
+- [USDA ARS, Crop Genome Sequences: A Critical Foundation for Food Security](https://www.ars.usda.gov/oc/utm/crop-genome-sequences-a-critical-foundation-for-food-security/).
+- [USDA ARS, Genomic selection in plant breeding](https://www.ars.usda.gov/research/publications/publication/?seqNo115=308931).
+- [FAO, International Treaty on Plant Genetic Resources for Food and Agriculture](https://www.fao.org/plant-treaty/overview/about-us/en).
+- [FAO (2022), State of Food and Agriculture: Leveraging agricultural automation](https://www.fao.org/family-farming/detail/en/c/1613700/).
+- [Biosystems Engineering (2016), Agricultural robots for field operations: concepts and components](https://doi.org/10.1016/j.biosystemseng.2016.06.014).
+- [Journal of Intelligent & Robotic Systems (2023), Survey of robotic harvesting systems and enabling technologies](https://doi.org/10.1007/s10846-022-01793-z).
+- [ISO 18497-1:2024, automated agricultural machinery safety design principles (scope page)](https://www.iso.org/standard/82684.html).
+- [ISO 18497-3:2024, autonomous operating zones (scope page)](https://www.iso.org/standard/82687.html).
+- [ISO 18497-4:2024, verification and validation principles (scope page)](https://www.iso.org/standard/82688.html).
