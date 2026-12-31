@@ -10,3 +10,4 @@
 - [Microbiology](microbiology/README.md) — draft; ideal binary fission.
 - [Physiology](physiology/README.md) — draft; homeostatic feedback.
 - [Biochemistry](biochemistry/README.md) — draft; serial reaction network.
+- [Agricultural science](agricultural-science/README.md): vertical farming, plant physiology, hydroponics, indoor agriculture, engineering, economics and pilot research.

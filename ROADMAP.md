@@ -10,4 +10,5 @@
 - [x] Start evolution with abstract selection and state switching.
 - [ ] Expand cell biology with organelles and metabolic pathway concepts.
 - [x] Start microbiology, physiology and biochemistry with abstract conceptual models.
+- [x] Start agricultural science with vertical farming and a standalone feasibility model.
 - [ ] Independently review drafts and tests.
